@@ -137,6 +137,7 @@
     "undici@npm:^8.3.0": "8.12.2",
     "ws": "^8.23.0",
     "unzipper": "^0.12.4",
+    "tedious": "^20.4.1",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
     "@azure/msal-node": "7.1.0"
   },
